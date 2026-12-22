@@ -11,3 +11,9 @@ rapidocr==3.10.1
 sentence-transformers==6.3.0
 streamlit==1.69.0
 httpx==0.29.0
+
+# Online servers run Linux, where the default PyTorch includes several GB of GPU files.
+# These lines pick the small CPU version there. Windows and Mac ignore them.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.12"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.13"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.16.0%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.14"

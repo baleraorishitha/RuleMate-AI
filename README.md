@@ -31,6 +31,16 @@ streamlit run app.py
 If PowerShell blocks `Activate.ps1`, use `run.bat`, which does not need it. The environment lives
 outside this folder so OneDrive does not try to sync thousands of library files.
 
+## Put it online (Streamlit Community Cloud)
+
+1. Sign in at <https://share.streamlit.io> with GitHub and choose **Create app**.
+2. Pick this repository, branch `main`, main file `app.py`.
+3. Open **Advanced settings**, choose Python 3.13, and paste this into **Secrets** with your own key:
+   `GROQ_API_KEY = "your-key"`
+4. Choose **Deploy**. The first start takes several minutes because it installs everything and builds the index.
+
+Never put the key in a file on GitHub. Everyone who opens the site shares its daily AI limit.
+
 ## Features
 
 | Feature | What it does |
