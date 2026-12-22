@@ -1,0 +1,13 @@
+chromadb==1.5.9
+google-genai==3.12.0
+numpy==2.5.5
+onnxruntime==1.32.0
+opencv-python-headless==5.1.0.95
+pydantic==2.14.4
+pymupdf==2.3
+pytest==9.2.0
+python-dotenv==1.2.4
+rapidocr==3.10.1
+sentence-transformers==6.3.0
+streamlit==1.69.0
+httpx==0.29.0

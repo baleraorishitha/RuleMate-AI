@@ -1,0 +1,355 @@
+{
+  "run_at": "2026-12-22T10:45:50",
+  "rows": [
+    {
+      "id": "Q1",
+      "question": "What is the minimum attendance needed for course promotion and to write the semester-end exam?",
+      "retrieval": true,
+      "output": {
+        "answer": "The minimum attendance required for course promotion and to write the semester‑end exam is **85%**. \n\n- **Condonation:** Up to 10% condonation may be granted for medical emergencies if proper documentation is submitted within a week, with a condonation fee required. \n- **Marginal cases:** Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board headed by the Vice‑Chancellor.",
+        "sources": [
+          {
+            "section": "Attendance requirements leading to promotion",
+            "page": 11,
+            "excerpt": "• Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam."
+          },
+          {
+            "section": "Attendance requirements leading to promotion",
+            "page": 11,
+            "excerpt": "• Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester-end exam."
+          },
+          {
+            "section": "Attendance requirements leading to promotion",
+            "page": 11,
+            "excerpt": "• Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "openai/gpt-oss-120b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q2",
+      "question": "I have 78% attendance because of a medical emergency. Can I write the semester-end exam, what must I do, and will I get attendance marks?",
+      "retrieval": true,
+      "output": {
+        "answer": "Yes, you can write the semester‑end exam if you obtain condonation for your attendance. You must submit proper medical documentation within a week, obtain up to 10% condonation from the Principal (and pay the required condonation fee) so that your attendance meets the 85% requirement for promotion and exam eligibility. If your attendance were slightly below 75%, a further relaxation could be considered by the condonation board headed by the Vice‑Chancellor. Once condonation is granted and you are promoted, you are eligible to sit for the exam. However, because your actual attendance is below 85%, you will receive **zero attendance marks**, even with condonation.",
+        "sources": [
+          {
+            "section": "Attendance requirements leading to promotion",
+            "page": 11,
+            "excerpt": "• Minimum Attendance: 85% attendance is required for course promotion and appearing for the semester-end exam."
+          },
+          {
+            "section": "Attendance requirements leading to promotion",
+            "page": 11,
+            "excerpt": "• Condonation: Up to 10% condonation by Principal, College of Engineering, is possible for medical emergencies with proper documentation submitted within a week. Students will be levied a condonation fee to appear for the semester-end exam."
+          },
+          {
+            "section": "Attendance requirements leading to promotion",
+            "page": 11,
+            "excerpt": "• Marginal Cases: Attendance slightly below 75% due to severe medical or valid reasons may be considered for further relaxation by the condonation board appointed and headed by the Vice-Chancellor."
+          },
+          {
+            "section": "Eligibility for appearing Sem-End Examination",
+            "page": 12,
+            "excerpt": "A Student registered for a course and got promoted is eligible to write the Semester End Examination for that course unless found ineligible due to one or more of the following reasons:\n• Shortfall of attendance."
+          },
+          {
+            "section": "Attendance-based marks",
+            "page": 11,
+            "excerpt": "• Mark Distribution: Marks are awarded based on attendance ranges: 85-88% = 1 mark, 89-91% = 2 marks, and so on. Below 85% results in zero marks, even with condonation."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "openai/gpt-oss-120b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q3",
+      "question": "In the College of Engineering, how are marks split between Semester-In and Semester-End evaluation, and what is needed to pass?",
+      "retrieval": true,
+      "output": {
+        "answer": "In the College of Engineering the marks are divided as follows:\n- **Semester‑In evaluation** contributes **60 %** of the course aggregate.\n- **Semester‑End examination** contributes **40 %** of the course aggregate.\n\nTo pass a course a student must:\n1. Achieve a combined aggregate of **at least 40 %** (the sum of the Semester‑In and Semester‑End components).  \n2. Meet or exceed the minimum passing marks specified for each end‑semester summative assessment component in the course handout.\n\nThese rules apply to all courses and are set by the course coordinator with approval from the Dean Academics.",
+        "sources": [
+          {
+            "section": "Assessment & Evaluation",
+            "page": 12,
+            "excerpt": "College / School Name: College of Engineering | Semester-In Evaluation (Weightage in percent) (A): 60 | Sem End Examination (Weightage in percent) (B): 40 | Minimum requirement for pass percent (A+B): 40 | Minimum requirement for pass percent B: 40"
+          },
+          {
+            "section": "Assessment & Evaluation",
+            "page": 12,
+            "excerpt": "The assessment in each theory subject consists of Sem In Exams, in class quizzes/tutorials/home-assignments/Active Learning Methods (continuous assessment) and the Semester End Exanimation (SEE). Students are advised to refer to the course handout to get more detailed information on assessment."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "openai/gpt-oss-20b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q4",
+      "question": "Under absolute grading, what letter grade and grade point does 72% get? When can relative grading be used?",
+      "retrieval": true,
+      "output": {
+        "answer": "Under absolute grading, a score of 72 % corresponds to a **letter grade A** (Very Good) and a **grade point of 8**.\n\nRelative grading can be used only when:\n- The section of the course has **at least 25 registered students**;\n- The **Course Coordinator** decides to apply relative grading, and this decision must receive **approval from the Dean of Academics**;\n- The choice is then specified in the course handout.\n\nThese conditions are the only limits for using relative grading as stated in the regulations.",
+        "sources": [
+          {
+            "section": "Grading Process › (i) Absolute Grading",
+            "page": 15,
+            "excerpt": "Performance: Very Good | Letter Grade: A | Grade Point: 8 | Percentage of marks: 70 - 79"
+          },
+          {
+            "section": "Grading Process",
+            "page": 15,
+            "excerpt": "At the end of all evaluation components based on the performance of the student, each student is awarded based on absolute/relative grading system. Relative grading is only applicable to a section of a course in which the number of registered students is greater than or equal to 25. Choice of grading system is decided by the Course Coordinator with due approval of Dean Academics and is specified in the course handout."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "openai/gpt-oss-20b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q5",
+      "question": "What are the conditions for First Class with Distinction, and does taking a supplementary exam affect it?",
+      "retrieval": true,
+      "output": {
+        "answer": "The regulations state that to be awarded First Class with Distinction a student must have a CGPA ≥ 7.75, must have cleared all courses on the first attempt, and must have completed the program within the prescribed minimum duration. However, if the student opts for a supplementary exam they become ineligible for the First Class with Distinction award.",
+        "sources": [
+          {
+            "section": "Award of Class",
+            "page": 10,
+            "excerpt": "• First class with Distinction: CGPA greater than or equal to 7.75, provided the student has cleared all the courses in first attempt and must have fulfilled all the program requirements in program specified minimum years duration."
+          },
+          {
+            "section": "Supplementary",
+            "page": 17,
+            "excerpt": "• A student is not eligible for the award of a degree with first class with Distinction, if they opt for the Supplementary option."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "openai/gpt-oss-120b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q6",
+      "question": "Who is eligible for a betterment exam, and how does it affect an Honors degree?",
+      "retrieval": true,
+      "output": {
+        "answer": "A student is eligible for a betterment exam if they have passed the course, their CGPA is less than or equal to 6.75, and the grade in the respective course is equal to or lower than a 'C'. The student may only reappear for the theory part of the course. If a student opts for the betterment option, they are not eligible for the award of a Degree with Honors.",
+        "sources": [
+          {
+            "section": "Betterment",
+            "page": 16,
+            "excerpt": "• A student may reappear for the semester-end examination for betterment, only in the theory part of a course to improve their grade, provided that the student has passed the course, his/her CGPA is less than or equal to 6.75 and the grade in the respective course is equal to or lower than a 'C'. In case of reappearing for a course, the best of the two grades will be considered."
+          },
+          {
+            "section": "Betterment",
+            "page": 16,
+            "excerpt": "• A student is not eligible for the award of a Degree with Honors if they opt for the betterment option."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "qwen/qwen3.8-27b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q7",
+      "question": "What is the maximum number of credits I can register for in a regular semester and in the summer term?",
+      "retrieval": true,
+      "output": {
+        "answer": "In a regular semester you may register for up to **30 credits** (the maximum credit load per semester).  In the summer term you may register for up to **12 credits** (the maximum credit load for the summer term).",
+        "sources": [
+          {
+            "section": "Registration Process › Key Guidelines",
+            "page": 5,
+            "excerpt": "• The maximum credit load per semester is 30."
+          },
+          {
+            "section": "Registration Process › Summer Term Registration",
+            "page": 6,
+            "excerpt": "• Credit Limit: The maximum credit load for the summer term is 12."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "openai/gpt-oss-20b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q8",
+      "question": "What is the difference between a Minor degree and a Double Major in additional credits required?",
+      "retrieval": true,
+      "output": {
+        "answer": "A Minor degree requires **20 additional credits** from another discipline, while a Double Major requires **40 additional credits** from the selected second major stream. Both require fulfilling the requirements of the student's primary discipline.",
+        "sources": [
+          {
+            "section": "Academic Flexibilities › Program Add-ons",
+            "page": 4,
+            "excerpt": "• Minor: Minor degree can be awarded if student fulfills all the program requirements of their discipline and are successful in completing a specified set of courses from another discipline through which they earn an additional 20 credits are eligible to get minor degree in that discipline."
+          },
+          {
+            "section": "Academic Flexibilities › Program Add-ons",
+            "page": 4,
+            "excerpt": "• Double Major: Double Major degree can be awarded if student earns 40 additional credits from the selected second major stream in addition to fulfilling the requirements of their first major."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "qwen/qwen3.8-27b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q9",
+      "question": "What are the penalties for copying from unauthorised material and for impersonation in an examination?",
+      "retrieval": true,
+      "output": {
+        "answer": "Copying from unauthorized material during an exam is penalised with **expulsion from the examination hall**, **cancellation of the exam performance in that subject**, and a **fine of Rs. 1000**. Impersonation during an examination results in **both the impersonator and the original candidate being expelled from the exam hall**; the original candidate’s performance is **cancelled in all subjects (including practical and project work)** and they are **barred from exams for two consecutive semesters** (continuation in the course is subject to academic regulations). If the impersonator is an outsider, they will be **handed over to the police**.",
+        "sources": [
+          {
+            "section": "Malpractice penalty policy",
+            "page": 20,
+            "excerpt": "Clause 3: Copying from any unauthorized material (e.g., paper, books, programmable calculators, palm computers) during the exam."
+          },
+          {
+            "section": "Malpractice penalty policy",
+            "page": 21,
+            "excerpt": "Penalty: Expulsion from the examination hall, cancellation of the exam performance in that subject, and a fine of Rs. 1000."
+          },
+          {
+            "section": "Malpractice penalty policy",
+            "page": 21,
+            "excerpt": "Clause 6: Impersonation during the examination.\nPenalty: Both the impersonator and the original candidate will be expelled from the exam hall. The original candidate's performance will be cancelled in all subjects, including practical and project work, and they will be barred from exams for two consecutive semesters. Continuation in the course is subject to academic regulations. The impersonator (if an outsider) will be handed over to the police."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "openai/gpt-oss-120b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "Q10",
+      "question": "Can I change my branch? Who is eligible, and from which semester does the change take effect?",
+      "retrieval": true,
+      "output": {
+        "answer": "Yes, a branch change is allowed under specific conditions. The change is effective from the **third semester**. Eligibility is limited to:\n- **Top‑1% CGPA (up to the second semester)** students who may change to any branch within the program discipline.\n- Students who have completed all first‑ and second‑semester courses **and** have a CGPA **≥ 8**; for them, a branch change is at the discretion of the KLEF and subject to seat availability.\n\nNo other students may change branches, and once a change is made it is final and binding.",
+        "sources": [
+          {
+            "section": "Branch Transfer",
+            "page": 10,
+            "excerpt": "(c) All changes of Branch will be effective from third semester. Change of branch shall not be permitted thereafter."
+          },
+          {
+            "section": "Branch Transfer",
+            "page": 10,
+            "excerpt": "(a) Top 1% (based on CGPA until 2ndsemester) students will be permitted to change to any branch of their choice within the program discipline."
+          },
+          {
+            "section": "Branch Transfer",
+            "page": 10,
+            "excerpt": "(b) Apart from students mentioned in above clause, those who have successfully completed all the first and second semester courses and with CGPA greater than or equal to 8 are also eligible to apply, but the change of Branch in such case is purely at the discretion of the KLEF."
+          }
+        ],
+        "evidence_status": "supported",
+        "evidence_coverage": "strong"
+      },
+      "model": "openai/gpt-oss-20b",
+      "missing_facts": [],
+      "answer": true,
+      "citation": true
+    },
+    {
+      "id": "U1",
+      "question": "What is the capital of France?",
+      "output": {
+        "answer": "This information is not available in the provided academic regulations.",
+        "sources": [],
+        "evidence_status": "insufficient",
+        "evidence_coverage": "insufficient"
+      },
+      "model": "qwen/qwen3.8-27b",
+      "refused": true
+    },
+    {
+      "id": "U2",
+      "question": "How much is the hostel mess fee per month?",
+      "output": {
+        "answer": "This information is not available in the provided academic regulations.",
+        "sources": [],
+        "evidence_status": "insufficient",
+        "evidence_coverage": "insufficient"
+      },
+      "model": "qwen/qwen3.8-27b",
+      "refused": true
+    },
+    {
+      "id": "U3",
+      "question": "What was the highest placement package last year?",
+      "output": {
+        "answer": "This information is not available in the provided academic regulations.",
+        "sources": [],
+        "evidence_status": "insufficient",
+        "evidence_coverage": "insufficient"
+      },
+      "model": "openai/gpt-oss-120b",
+      "refused": true
+    },
+    {
+      "id": "U4",
+      "question": "Who won the 2023 Cricket World Cup?",
+      "output": {
+        "answer": "This information is not available in the provided academic regulations.",
+        "sources": [],
+        "evidence_status": "insufficient",
+        "evidence_coverage": "insufficient"
+      },
+      "model": "openai/gpt-oss-20b",
+      "refused": true
+    },
+    {
+      "id": "U5",
+      "question": "What are the library opening hours?",
+      "output": {
+        "answer": "This information is not available in the provided academic regulations.",
+        "sources": [],
+        "evidence_status": "insufficient",
+        "evidence_coverage": "insufficient"
+      },
+      "model": "openai/gpt-oss-20b",
+      "refused": true
+    }
+  ]
+}
